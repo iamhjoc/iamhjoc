@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on obtaining my B.Tech degree.<br>👯 I’m looking to collaborate on open-source projects or interesting web applications.<br>🌱 I’m currently learning Web Development and Data Structures & Algorithms (DSA).<br>💬 Ask me about front-end basics or my journey into software engineering.<br>⚡ Talk is cheap show me the code :) .
+👯 I’m looking to collaborate on open-source projects or interesting web applications.<br>🌱 I’m currently learning Web Development and Data Structures & Algorithms (DSA).<br>💬 Ask me about front-end basics or my journey into software engineering.<br>⚡ Talk is cheap show me the code :) .
 
 
 ## 🌐 Socials:
